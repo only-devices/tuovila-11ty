@@ -10,18 +10,15 @@ body {
   background-color: var(--secondary-color);
   font-size: 16px;
   padding-top: 20px;
-  padding-right: 100px;
-  padding-left: 100px;
+  padding-right: 10em;
+  padding-left: 10em;
 }
 
 .content {
-  width: 75%;
-  align-content: center;
-  display: inline-block;
-}
-
-.header-nav {
-  width: 100%;
+  padding-left: 4rem;
+  padding-right: 4rem;
+  padding-top: 2rem;
+  padding-bottom: 4rem;
 }
 
 a {

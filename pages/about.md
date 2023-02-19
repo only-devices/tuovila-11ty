@@ -1,5 +1,5 @@
 ---
-layout: layout.html
+layout: base-layout.html
 ---
 
 # About me

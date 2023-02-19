@@ -1,5 +1,5 @@
 ---
-layout: layout.html
+layout: base-layout.html
 ---
 
 # <img src="/public/waving-hand.png" alt="hello!" height="44" class="wave" /> Hello, I'm eric!
